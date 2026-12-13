@@ -20,9 +20,14 @@ I segmented the product portfolio into two distinct behavioral categories:
 
 ![Forecast Chart](forecast-chart.png)
 
+*Below: Analysis of Product B (Stable). The 7-day moving average filters out daily noise instead of chasing it.*
+
+![Stable Demand Chart](stable-demand-chart.png)
+
 ## 💡 Business Impact
 - **Reduced Stockouts:** High-volatility products are now replenished faster due to the responsive model.
 - **Inventory Reduction:** Stable products no longer carry "panic buffer" stock caused by over-reacting to noise.
 
 ## 📂 File Description
-- `Forecasting_Model.xlsx`: The dataset and formulas used to calculate MAPE (Mean Absolute Percentage Error) and generate the forecasts.
+- `forecast-chart.png`: Product A (volatile) actual demand vs. exponential smoothing forecast.
+- `stable-demand-chart.png`: Product B (stable) actual demand vs. 7-day moving average forecast.
